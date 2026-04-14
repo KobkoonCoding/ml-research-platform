@@ -29,3 +29,7 @@ Thumbs.db
 # Build
 *.log
 
+.agents/
+
+# HF Space (separate git repo, deployed independently)
+hf-space/
